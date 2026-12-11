@@ -14,7 +14,7 @@ Aqui eu documento meu laboratório de segurança: ataques simulados em ambiente 
 
 | Projeto | O que mostra | Status |
 |---|---|---|
-| [Detectando Brute Force SSH com Wazuh](https://github.com/marcospaulotheodoro948-cloud/soc-lab-wazuh-ssh-bruteforce) | Ataque com Hydra, detecção no Wazuh, análise no Wireshark, contenção com Active Response, MITRE ATT&CK T1110 | 🚧 Em andamento |
+| [Detectando Brute Force SSH com Wazuh](https://github.com/marcospaulotheodoro/soc-lab-wazuh-ssh-bruteforce) | Ataque com Hydra, detecção no Wazuh, análise no Wireshark, contenção com Active Response, MITRE ATT&CK T1110 | 🚧 Em andamento |
 
 ## 🧰 Ferramentas do meu lab
 
